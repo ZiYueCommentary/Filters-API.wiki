@@ -1,3 +1,4 @@
 Welcome to the Filters API wiki!
 
-https://gitbook.ziyuesinicization.site/filters-api
+Guide: https://gitbook.ziyuesinicization.site/filters-api
+Javadoc: https://maven.ziyuesinicization.site/javadoc/releases/ziyue/filters
